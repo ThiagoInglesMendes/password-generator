@@ -11,16 +11,35 @@
 <body>
 
     <main>
-        <!--titulo e descrição-->
-        <h1>GERADOR DE SENHAS</h1>
-        <h2>Crie senhas fortes e seguras em segundos para proteger suas contas e informações pessoais.</h2>
-        <!--titulo e descrição-->
-        <input type="text" id="senha" readonly>
-        <label for="tamanho">Tamanho da senha:</label>
-        <input type="number" id="tamanho" min="1" max="100">
-        <button>Gerar Senha</button>
-        <button id="copiar">Copiar Senha</button>
-        <input type="text">
+        <!--inicio-->
+        <div class="inicio">
+            <h1>GERADOR DE SENHAS</h1>
+            <h2>Crie senhas fortes e seguras em segundos para proteger suas contas e informações pessoais.</h2>
+        </div>
+        <!--inicio-->
+
+        <div class="gerador">
+            <input type="text" id="senha" readonly>
+            <label for="tamanho"> Tamanho da senha: </label>
+            <input type="number" id="tamanho" min="1" max="100">
+            <!--caixa de símbolos e números-->
+            <div class="checkbox">
+                <label>
+                    <p>Símbolos</p>
+                    <input type="checkbox">
+                    <p>Números</p>
+                    <input type="checkbox">
+                </label>
+            </div>
+
+            <!--caixa de símbolos e números-->
+        </div>
+           <!--botão de gerar senha e copiar--> 
+            <div class="botao-de-gerar-senhas">
+                 <button>Gerar senha</button>
+                 <button>Copiar</button>
+                </div>
+           <!--botão de gerar senha e copiar--> 
     </main>
 
 </body>
