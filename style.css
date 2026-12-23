@@ -1,1 +1,8 @@
-body {}
+body {
+    letter-spacing: 1px;
+
+}
+
+p {
+    font-size: 22px;
+}
