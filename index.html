@@ -1,51 +1,115 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="style.css">
-    <title> Gerador de Senhas </title>
+
+    <title>Gerador</title>
 </head>
 
 <body>
 
-    <main>
+    <main class="layout">
 
-        <!--inicio-->
-        <div class="inicio">
-            <h1>GERADOR DE SENHAS</h1>
-            <h2>Crie senhas fortes e seguras em segundos para proteger suas contas e informações pessoais.</h2>
-        </div>
-        <!--inicio-->
+        <!-- Apresentação -->
+        <section class="apresentacao">
+            <span class="subtitulo">SEGURANÇA DIGITAL</span>
 
-        <div class="gerador">
+            <h1>Gerador de senhas fortes e seguras.</h1>
 
-            <input type="text" id="senha" readonly>
+            <p>
+                Crie senhas personalizadas em segundos.
+                Escolha o tamanho e os caracteres para
+                proteger suas contas e informações pessoais.
+            </p>
+        </section>
+        <!-- Apresentação -->
 
-            <label for="tamanho">Tamanho da senha:</label>
-            <input type="number" id="tamanho" min="1" max="100">
+        <!-- Gerador -->
+        <section class="gerador">
 
-            <!--caixa de símbolos e números-->
-            <div class="checkbox">
-                <label>
-                    Símbolos
-                    <input type="checkbox" id="simbolos">
+            <h2>Crie sua senha</h2>
 
-                    Números
-                    <input type="checkbox" id="numeros">
-                </label>
+            <p class="descricao">
+                Personalize sua senha de acordo com suas preferências.
+            </p>
+
+            <!-- Campo da senha -->
+            <div class="visor">
+                <input type="text" id="senha"
+                    placeholder="Sua senha aparecerá aqui" readonly>
+
+                <button id="copiar">Copiar</button>
             </div>
-            <!--caixa de símbolos e números-->
+            <!-- Campo da senha -->
 
-        </div>
+            <!-- Tamanho -->
+            <div class="campo-tamanho">
+                <label for="tamanho">Tamanho da senha</label>
 
-        <!--botão de gerar senha e copiar-->
-        <div class="botao-de-gerar-senhas">
-            <button>Gerar senha</button>
-            <button id="copiar">Copiar</button>
-        </div>
-        <!--botão de gerar senha e copiar-->
+                <input type="number" id="tamanho"
+                    min="1" max="100" value="14">
+            </div>
+            <!-- Tamanho -->
+
+            <!-- Opções -->
+            <div class="opcoes">
+
+                <h3>Tipos de caracteres</h3>
+
+                <div class="checkbox">
+
+                    <label class="opcao">
+                        Letras maiúsculas
+                        <input type="checkbox" id="maiusculas" checked>
+                    </label>
+
+                    <label class="opcao">
+                        Letras minúsculas
+                        <input type="checkbox" id="minusculas" checked>
+                    </label>
+
+                    <label class="opcao">
+                        Números
+                        <input type="checkbox" id="numeros" checked>
+                    </label>
+
+                    <label class="opcao">
+                        Símbolos
+                        <input type="checkbox" id="simbolos" checked>
+                    </label>
+
+                </div>
+            </div>
+            <!-- Opções -->
+
+            <!-- Força da senha -->
+            <div class="forca-senha">
+
+                <div class="forca-texto">
+                    <span>Força da senha</span>
+                    <span id="forca">Aguardando geração</span>
+                </div>
+
+                <div class="barra-forca"></div>
+
+            </div>
+            <!-- Força da senha -->
+
+            <!-- Botão -->
+            <button class="botao-gerar">
+                Gerar senha
+            </button>
+            <!-- Botão -->
+
+            <p id="mensagem"></p>
+
+        </section>
+        <!-- Gerador -->
 
     </main>
 
